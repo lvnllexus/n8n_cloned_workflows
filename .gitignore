@@ -1,0 +1,6 @@
+workflows/Code/1756_Code_HTTP_Automation_Webhook.json
+workflows/Http/1964_HTTP_Aggregate_Automation_Webhook.json
+
+# Block credentialed n8n workflows
+workflows/Code/1756_Code_HTTP_Automation_Webhook.json
+workflows/Http/1964_HTTP_Aggregate_Automation_Webhook.json
